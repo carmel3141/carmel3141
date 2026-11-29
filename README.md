@@ -1,13 +1,14 @@
-### Hi, I'm Matthew 👋
+# Matthew Lukacs
 
-**Maths & Physics tutor · Bookkeeper (Cert IV) · Builder of small, useful tools**
+Maths and physics tutor, bookkeeper (Cert IV FNS40222), Canberra.
 
-Based in Canberra, Australia. I tutor mathematics and physics, keep books for small businesses & sole traders, and build focused Python tooling that turns messy data into clean, auditable records.
+I tutor high school and first-year university maths and physics, keep books for small businesses and sole traders, and build small Python tools for reconciliation and data cleanup.
 
-- 🎓 **Senior Dux (2022)** — I teach maths & physics the way I learned them: systematically, with worked examples you keep
-- 📊 **Certificate IV in Accounting & Bookkeeping (FNS40222)** — reconciliations, financial reporting, data cleanup
-- 🐍 **Tooling** — reconciliation engines, spreadsheet profilers, CSV & text cleaners — built to fix real workflows
+- Senior Dux, 2022
+- Certificate IV in Accounting and Bookkeeping (FNS40222), completed March 2025
+- Tooling: reconciliation engine, spreadsheet profiler, CSV and text cleaners
 
-🌐 **Portfolio:** [carmel3141.github.io](https://carmel3141.github.io) · ✉️ **Email:** [mattstutoringhb@gmail.com](mailto:mattstutoringhb@gmail.com)
+Website: https://carmel3141.github.io
+Email: mattstutoringhb@gmail.com
 
-📬 Currently taking on tutoring students and bookkeeping clients — reach out any time.
+Currently taking on tutoring students and bookkeeping clients.
