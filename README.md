@@ -6,6 +6,7 @@ I tutor high school and first-year university maths and physics, keep books for 
 
 - Senior Dux, 2022
 - Certificate IV in Accounting and Bookkeeping (FNS40222), completed March 2025
+- UQ Computing Society Hackathon, Aug 2025 — team won Best Newcomers for a tool that turns Boolean expressions into Minecraft redstone circuits
 - Tooling: reconciliation engine, spreadsheet profiler, CSV and text cleaners
 
 Website: https://carmel3141.github.io
