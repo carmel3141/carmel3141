@@ -9,6 +9,6 @@ I write Python tools for data verification, numerical checks, and document workf
 - **Credentials:** Certificate IV in Accounting and Bookkeeping (FNS40222, March 2025)
 - **Tools:** Python, LaTeX, Linux, spreadsheets, scientific computing
 
-Website: https://carmel3141.github.io
-Tutoring: https://carmel3141.github.io/tutoring.html
-Email: mattstutoringhb@gmail.com
+Website: https://clearworkings.com
+Tutoring: https://clearworkings.com/tutoring.html
+Email: hello@clearworkings.com
