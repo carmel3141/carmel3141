@@ -1,15 +1,13 @@
 # Matthew Lukacs
 
-Maths and physics tutor, bookkeeper (Cert IV FNS40222), Canberra.
+Pure mathematics and physics at ANU. Based in Canberra, Australia.
 
-I tutor high school and first-year university maths and physics, keep books for small businesses and sole traders, and build small Python tools for reconciliation and data cleanup.
+I build Python tooling for data verification, numerical/evaluation scripts, and document workflows, and I run maths and physics tutoring (asynchronous written marking and online sessions).
 
-- Senior Dux, 2022
-- Certificate IV in Accounting and Bookkeeping (FNS40222), completed March 2025
-- UQ Computing Society Hackathon, Aug 2025 — team won Best Newcomers for a tool that turns Boolean expressions into Minecraft redstone circuits ([repo](https://github.com/pajorn/proofbyminecraft))
-- Tooling: reconciliation engine, spreadsheet profiler, CSV and text cleaners
+- **Proof by Minecraft** — Boolean expressions to Minecraft redstone circuits; Best Newcomers at UQ Computing Society Hackathon 2025 ([repo](https://github.com/pajorn/proofbyminecraft))
+- **Education** — Mathematics and physics at the Australian National University (pure maths focus); Senior Dux (2022)
+- **Credentials** — Certificate IV in Accounting and Bookkeeping (FNS40222, March 2025)
+- **Stack** — Python, LaTeX, Linux, spreadsheets, scientific computing
 
 Website: https://carmel3141.github.io
 Email: mattstutoringhb@gmail.com
-
-Currently taking on tutoring students and bookkeeping clients.
