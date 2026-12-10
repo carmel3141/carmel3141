@@ -2,7 +2,7 @@
 
 Pure mathematics and physics at ANU. Based in Canberra, Australia.
 
-I write Python tools for data verification, numerical checks, and document workflows, and I run maths and physics tutoring (written exam marking and live sessions).
+I write Python tools for data verification, numerical checks, and document workflows, and I run 1-on-1 maths and physics tutoring (plus written exam marking).
 
 - **Proof by Minecraft:** Boolean expressions compiled to Minecraft redstone circuits; built the original Tkinter interface and wrote the LaTeX paper; Best Newcomers at UQ Computing Society Hackathon 2025 ([repo](https://github.com/pajorn/proofbyminecraft))
 - **Brownian Motion Simulation (PHYS2020):** Built both Python/Pygame simulations (NumPy/SciPy/Matplotlib random walk and interactive hard-sphere box) and wrote the REVTeX paper, extracting diffusion coefficients and Boltzmann's constant within 0.8% of NIST/Stokes-Einstein values across four 30-particle runs ([repo](https://github.com/carmel3141/Brownian-Motion-Simulation-PHYS2020), [paper PDF](https://github.com/carmel3141/Brownian-Motion-Simulation-PHYS2020/blob/main/tex/finalreport.pdf))
